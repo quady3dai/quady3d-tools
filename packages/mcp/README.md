@@ -2,6 +2,8 @@
 
 # Quady3D MCP 0.1.2
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-quady3dai-quady3d-tools-74828c6e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-quady3dai-quady3d-tools-74828c6e)
+
 [Official setup](https://quady3d.com/integrations/mcp) · [API documentation](https://quady3d.com/developers/docs) · [Models](https://quady3d.com/developers/models) · [Source](https://github.com/quady3dai/quady3d-tools)
 
 Official local MCP server by Quady3D AI. Node.js 22+ is required. Create 3D assets from text or one selected image, resume original tasks and save files inside allowed project folders. The client is MIT licensed; cloud use requires a Quady3D account, credits and model download access.
